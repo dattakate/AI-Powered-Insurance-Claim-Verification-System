@@ -1,0 +1,9 @@
+HackerRank Multi-Modal Evidence Review
+
+Development Summary:
+- Built project structure in Python.
+- Used Ollama with LLaVA for local vision analysis.
+- Loaded claims.csv, user_history.csv and evidence_requirements.csv.
+- Implemented image analysis pipeline.
+- Generated output.csv in the required format.
+- Used ChatGPT to assist with project architecture, debugging, and code generation.
